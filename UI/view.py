@@ -35,7 +35,7 @@ class View(ft.UserControl):
         self.txt_latitude = ft.TextField(label="Latitude", hint_text="inserire una latitudine")
         self.txt_longitude = ft.TextField(label="Longitude", hint_text="inserire una longitudine")
         self.ddshape = ft.Dropdown(label="Shape",
-                                   hint_text="Forma da analizzare per gli avvistamenti.")
+                                   hint_text="Forma da analizzare per gli avvistamenti.", options=self._controller.metti_opzioni_shape())
         self._controller.fill_ddshape()
 
         row1 = ft.Row([self.txt_latitude, self.txt_longitude, self.ddshape],
